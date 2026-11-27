@@ -1,0 +1,133 @@
+.product-details {
+  padding-top: 32px;
+  padding-bottom: 56px;
+}
+
+.product-details-back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--main_color);
+  font-weight: 600;
+}
+
+.product-details-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: start;
+  padding: clamp(20px, 4vw, 48px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--white_color);
+}
+
+.product-details-image {
+  display: grid;
+  min-height: 360px;
+  place-items: center;
+  border-radius: 8px;
+  background: #f8fafb;
+}
+
+.product-details-image img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+}
+
+.product-details-thumbnails {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.product-details-thumbnails button {
+  flex: 0 0 72px;
+  height: 72px;
+  padding: 4px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--white_color);
+  cursor: pointer;
+}
+
+.product-details-thumbnails button.active {
+  border-color: var(--main_color);
+}
+
+.product-details-thumbnails img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-details-category {
+  margin: 0 0 8px;
+  color: var(--main_color);
+  text-transform: capitalize;
+}
+
+.product-details-info h1 {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 4vw, 38px);
+}
+
+.product-details-rating {
+  margin: 0 0 18px;
+}
+
+.product-details-rating > span:first-child {
+  color: #f5a623;
+}
+
+.product-details-brand {
+  color: var(--p_color);
+}
+
+.product-details-price {
+  margin: 0;
+  color: var(--main_color);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.product-details-discount {
+  margin: 4px 0 0;
+  color: #238636;
+  font-weight: 600;
+}
+
+.product-details-description {
+  margin: 22px 0;
+  line-height: 1.7;
+}
+
+.product-details-stock {
+  margin: 0 0 18px;
+  font-weight: 600;
+}
+
+.product-details-cart {
+  padding: 12px 24px;
+  border-radius: 6px;
+  background: var(--main_color);
+  color: var(--white_color);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-details-cart:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .product-details-content {
+    grid-template-columns: 1fr;
+  }
+
+  .product-details-image {
+    min-height: 260px;
+  }
+}
